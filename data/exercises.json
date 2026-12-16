@@ -1151,5 +1151,73 @@
       "joint_stress": 1
     },
     "cues": "Eğimli sehpaya göğsünüzü yaslayıp kolları 45° açıyla yana açın; bel ve omuz dostudur."
+  },
+  {
+    "id": "ex_054",
+    "name": "Barbell Floor Press (Yerde Halter İtiş)",
+    "muscle_group": "gogus",
+    "sub_muscle": "orta_gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "halter",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 8,
+      "strength": 9,
+      "fat_loss": 6,
+      "endurance": 6,
+      "joint_stress": 3
+    },
+    "cues": "Yerde sırt üstü uzanarak dirsekler yere değdiğinde duraklayıp itin; başlangıç ve omuz dostu halter itişidir."
+  },
+  {
+    "id": "ex_055",
+    "name": "Barbell Glute Bridge (Halter Kalça Köprüsü)",
+    "muscle_group": "bacak",
+    "sub_muscle": "kalca",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "halter",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 9,
+      "fat_loss": 7,
+      "endurance": 7,
+      "joint_stress": 2
+    },
+    "cues": "Kalça üzerine pedle yerleştirilen barı topuklardan güç alarak yukarı kaldırın; diz ve başlangıç dostudur."
+  },
+  {
+    "id": "ex_056",
+    "name": "Barbell Landmine / Pendlay Hafif Çekiş",
+    "muscle_group": "sirt",
+    "sub_muscle": "orta_sirt_yatay",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "halter",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 8,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 7,
+      "joint_stress": 3
+    },
+    "cues": "Hafif barla omurgayı nötr tutarak kontrollü çekiş yapın; başlangıç düzeyi halter sırt temelidir."
   }
 ]

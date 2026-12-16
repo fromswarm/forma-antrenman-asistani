@@ -39,7 +39,7 @@ EQUIPMENT_LABELS: Dict[str, str] = {
     "halter": "Halter (Barbell)",
     "makine_kablo": "Makine / Kablo",
     "direnc_bandi": "Direnç Bandı",
-    "kardiyo_ekipmani": "Kardiyo (Koşu Bandı / Bisiklet / Kürek)",
+    "kardiyo_ekipmani": "Kardiyo Ekipmanı",
 }
 
 INJURY_LABELS: Dict[str, str] = {
@@ -56,7 +56,7 @@ MUSCLE_LABELS: Dict[str, str] = {
     "bacak": "Bacak",
     "kol": "Kol",
     "karin": "Karın / Merkez",
-    "kardiyo": "Kardiyo / Metabolik",
+    "kardiyo": "Kardiyo",
 }
 
 SUB_MUSCLE_LABELS: Dict[str, str] = {

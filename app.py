@@ -594,8 +594,8 @@ with st.sidebar:
     age = a_col.number_input("Yaş", min_value=15, max_value=80, step=1, key="age_input")
 
     h_col, w_col = st.columns(2)
-    height_cm = h_col.number_input("Boy (cm)", min_value=130.0, max_value=220.0, step=1.0, key="height_input")
-    weight_kg = w_col.number_input("Kilo (kg)", min_value=40.0, max_value=180.0, step=0.5, key="weight_input")
+    height_cm = h_col.number_input("Boy (cm)", min_value=130.0, max_value=220.0, step=1.0, format="%.0f", key="height_input")
+    weight_kg = w_col.number_input("Kilo (kg)", min_value=40.0, max_value=180.0, step=0.5, format="%.1f", key="weight_input")
 
     know_bf = st.checkbox("Yağ oranımı biliyorum", key="know_bf_input")
     body_fat_pct = st.slider("Mevcut Yağ (%)", 6.0, 45.0, step=0.5, key="bf_input") if know_bf else None
@@ -926,6 +926,12 @@ with tab1:
                 ]),
                 use_container_width=True,
                 hide_index=True,
+                column_config={
+                    "Faz": st.column_config.TextColumn("Faz", width="medium"),
+                    "Set": st.column_config.NumberColumn("Set", width="small"),
+                    "RIR": st.column_config.TextColumn("RIR", width="small"),
+                    "Kural": st.column_config.TextColumn("İlerleme Kuralı", width="large"),
+                },
             )
 
 with tab2:
@@ -1001,7 +1007,7 @@ with tab2:
             )
 
 with tab3:
-    c_left, c_right = st.columns([1.1, 1], gap="large")
+    c_left, c_right = st.columns([1, 1.25], gap="large")
     with c_left:
         st.markdown("**AHP Kriter Ağırlıkları**")
         weights_df = pd.DataFrame([
@@ -1023,8 +1029,12 @@ with tab3:
     with c_right:
         st.markdown("**Saaty İkili Karşılaştırma Matrisi (4×4)**")
         ahp_mat = build_ahp_matrix(plan.profile)
-        lbls = [CRITERIA_LABELS[c] for c in CRITERIA_NAMES]
-        st.dataframe(pd.DataFrame(ahp_mat, index=lbls, columns=lbls).round(2), use_container_width=True)
+        short_lbls = ["Hedef", "Bileşik", "Seviye", "Güvenlik"]
+        st.dataframe(
+            pd.DataFrame(ahp_mat, index=short_lbls, columns=short_lbls).round(2),
+            use_container_width=True,
+        )
+        st.caption(f"Tutarlılık Oranı: CR = {plan.ahp_cr:.4f} (Eşik: < 0.10)")
 
     st.divider()
     st.markdown("**TOPSIS Güvenli Egzersiz Sıralaması**")
@@ -1093,7 +1103,7 @@ with tab4:
         ratio = round(push_sets / pull_sets, 2) if pull_sets > 0 else 0.0
         st.markdown(
             f"""
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px;">
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:10px;">
               <div class="kpi-card"><div class="kpi-label">İtiş</div><div class="kpi-val">{push_sets} set</div></div>
               <div class="kpi-card"><div class="kpi-label">Çekiş</div><div class="kpi-val">{pull_sets} set</div></div>
               <div class="kpi-card"><div class="kpi-label">Oran</div><div class="kpi-val">{ratio}</div></div>
@@ -1101,19 +1111,31 @@ with tab4:
             """,
             unsafe_allow_html=True,
         )
+        if pull_sets > 0 and push_sets > 0:
+            if 0.7 <= ratio <= 1.65:
+                st.success(f"Postür Dengesi: İtiş / Çekiş oranı ({ratio}) optimal aralıkta (0.7–1.65).")
+            elif ratio > 1.65:
+                st.warning(f"İtiş Baskın ({ratio}): Omuz sağlığı için 1 ek sırt/çekiş hareketi ile dengeleyebilirsiniz.")
+            else:
+                st.info(f"Çekiş Baskın ({ratio}): Postür açısından güvenli; dilerseniz 1 göğüs/omuz hareketi ekleyebilirsiniz.")
+
         if eliminated_report:
             st.caption(f"Kısıtlar nedeniyle elenen {len(eliminated_report)} egzersiz:")
             st.dataframe(
                 pd.DataFrame([
                     {
                         "Egzersiz": row["Egzersiz"],
-                        "Neden": row["Eleme Nedeni"],
+                        "Eleme Nedeni": row["Eleme Nedeni"],
                     }
                     for row in eliminated_report
                 ]),
                 use_container_width=True,
                 hide_index=True,
                 height=340,
+                column_config={
+                    "Egzersiz": st.column_config.TextColumn("Egzersiz", width="medium"),
+                    "Eleme Nedeni": st.column_config.TextColumn("Eleme Nedeni", width="large"),
+                },
             )
         else:
             st.success("Kısıt nedeniyle elenen egzersiz yok.")

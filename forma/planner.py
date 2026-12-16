@@ -36,7 +36,21 @@ PRESCRIPTION_MATRIX: Dict[str, Dict[str, Tuple[int, str, int]]] = {
 }
 
 
-def _prescribe_resistance(goal: str, mechanic: str, level: str) -> Tuple[int, str, int]:
+# Time/control-based core & carry exercises that should NOT be prescribed with %1RM
+SPECIAL_PRESCRIPTIONS: Dict[str, Tuple[int, str, int]] = {
+    "ex_038": (3, "30-45 sn | İzometrik | RIR 2", 60),             # Plank
+    "ex_050": (3, "30-40 sn (her kol) | Taşıma (Carry) | RIR 2", 60),  # Dumbbell Suitcase Carry
+    "ex_039": (3, "10-12 tekrar (her taraf) | Kontrollü Tempo", 60),   # Dead Bug
+    "ex_041": (3, "10-12 tekrar (her taraf) | Kontrollü Tempo", 60),   # Bird-Dog
+}
+
+
+def _prescribe_resistance(goal: str, mechanic: str, level: str, exercise_id: str = "") -> Tuple[int, str, int]:
+    if exercise_id in SPECIAL_PRESCRIPTIONS:
+        sets, reps, rest = SPECIAL_PRESCRIPTIONS[exercise_id]
+        if level == "baslangic":
+            sets = max(2, sets - 1)
+        return sets, reps, rest
     goal_cfg = PRESCRIPTION_MATRIX.get(goal, PRESCRIPTION_MATRIX["hipertrofi"])
     mech_key = "compound" if mechanic == "compound" else "isolation"
     sets, reps, rest = goal_cfg[mech_key]
@@ -209,7 +223,9 @@ def build_weekly_plan(
             if chosen.exercise.sub_muscle:
                 used_sub_muscles_today.add(chosen.exercise.sub_muscle)
 
-            sets, reps, rest_sec = _prescribe_resistance(profile.goal, chosen.exercise.mechanic, profile.level)
+            sets, reps, rest_sec = _prescribe_resistance(
+                profile.goal, chosen.exercise.mechanic, profile.level, chosen.exercise.id
+            )
             day_exercises.append(
                 PrescribedExercise(
                     exercise=chosen.exercise,
@@ -234,7 +250,9 @@ def build_weekly_plan(
                     used_ids_today.add(cand.exercise.id)
                     if cand.exercise.sub_muscle:
                         used_sub_muscles_today.add(cand.exercise.sub_muscle)
-                    sets, reps, rest_sec = _prescribe_resistance(profile.goal, cand.exercise.mechanic, profile.level)
+                    sets, reps, rest_sec = _prescribe_resistance(
+                        profile.goal, cand.exercise.mechanic, profile.level, cand.exercise.id
+                    )
                     day_exercises.append(
                         PrescribedExercise(
                             exercise=cand.exercise,
@@ -247,13 +265,15 @@ def build_weekly_plan(
                     muscle_set_totals[muscle] += sets
                     break
 
-        # Append evidence-based cardio finisher when scheduled (ensuring no duplicate ID)
-        if include_cardio_today:
+        # Append evidence-based cardio finisher when scheduled OR when user has only cardio equipment (prevent empty day)
+        needs_cardio = include_cardio_today or (len(day_exercises) == 0 and len(cardio_candidates) > 0)
+        if needs_cardio:
             avail_cardio = [c for c in cardio_candidates if c.exercise.id not in used_ids_today]
             if avail_cardio:
                 chosen_cardio = avail_cardio[cardio_usage % len(avail_cardio)]
                 cardio_usage += 1
-                cardio_sessions_left -= 1
+                if cardio_sessions_left > 0:
+                    cardio_sessions_left -= 1
                 used_ids_today.add(chosen_cardio.exercise.id)
                 day_exercises.append(
                     PrescribedExercise(
@@ -371,7 +391,7 @@ def swap_exercise_in_plan(
             rest_seconds=0,
         )
     else:
-        sets, reps, rest_sec = _prescribe_resistance(plan.profile.goal, ex.mechanic, plan.profile.level)
+        sets, reps, rest_sec = _prescribe_resistance(plan.profile.goal, ex.mechanic, plan.profile.level, ex.id)
         new_item = PrescribedExercise(
             exercise=ex,
             topsis_score=replacement.topsis_score,
