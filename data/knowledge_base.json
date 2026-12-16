@@ -1,0 +1,212 @@
+[
+  {
+    "id": "kb_01",
+    "topic": "hipertrofi_hacim",
+    "title": "Hipertrofi İçin Haftalık Set Hacmi ve Doz-Tepki İlişkisi",
+    "source": "Schoenfeld, Ogborn & Krieger (2017) - Journal of Sports Sciences | DOI: 10.1080/02640414.2016.1210197",
+    "content": "Haftalık direnç antrenmanı hacmi ile kas kütlesi artışı arasında net bir doz-tepki ilişkisi vardır. Kas grubu başına haftalık 10+ çalışma seti, daha düşük hacimlere kıyasla anlamlı derecede daha yüksek hipertrofi sağlar."
+  },
+  {
+    "id": "kb_02",
+    "topic": "hipertrofi_kilavuz",
+    "title": "Atletik Popülasyonda Hipertrofi Optimizasyonu (IUSCA)",
+    "source": "Schoenfeld et al. (2021) - Int. Journal of Strength and Conditioning | DOI: 10.47206/ijsc.v1i1.81",
+    "content": "Kas gelişimini en üst düzeye çıkarmak için haftalık 10-20 set, set başına 6-15 tekrar aralığı, tükenişe yakın efor (RIR 1-2) ve bileşik + izolasyon hareket kombinasyonu önerilir."
+  },
+  {
+    "id": "kb_03",
+    "topic": "hacim_frekans_2025",
+    "title": "Haftalık Hacim ve Sıklık Meta-Regresyonu (Güncel)",
+    "source": "Pelland et al. (2025) - Sports Medicine | DOI: 10.1007/s40279-025-02344-w",
+    "content": "Güncel meta-regresyon bulguları, hipertrofinin haftalık fraksiyonel set hacmiyle azalan verimler yasasıyla arttığını; kuvvet kazanımlarında ise haftalık antrenman sıklığının (2-3x/hafta frekans) temel belirleyici olduğunu göstermektedir."
+  },
+  {
+    "id": "kb_04",
+    "topic": "rir_tukenis_yakinligi_2024",
+    "title": "Tükenişe Yakınlık (RIR) Doz-Tepki Meta-Regresyonu",
+    "source": "Robinson et al. (2024) - Sports Medicine | DOI: 10.1007/s40279-024-02069-2 | PMID: 38970765",
+    "content": "Hipertrofi, setler tükenişe yaklaştıkça (RIR 0-2) belirgin şekilde artar. Buna karşın maksimal kuvvet kazanımları tükenişe gitmeden (RIR 2-4) platoya ulaşır; bu nedenle kuvvette gereksiz yorgunluktan kaçınmak için RIR 2-3 idealdir."
+  },
+  {
+    "id": "kb_05",
+    "topic": "agirlik_tekrar_bjsm_2023",
+    "title": "Yük (%1RM), Set ve Tekrar Reçetesi Ağ Meta-Analizi (BJSM)",
+    "source": "Currier et al. (2023) - British Journal of Sports Medicine | DOI: 10.1136/bjsports-2023-106807 | PMID: 37414459",
+    "content": "Bayesyen ağ meta-analizi, maksimal kuvvet için yüksek yüklerin (>%80 1RM, 3-6 tekrar) üstün olduğunu; hipertrofide ise yeterli hacim ve efor sağlandığında geniş bir yük/tekrar aralığının (%65-85 1RM, 6-15 tekrar) benzer kas büyümesi ürettiğini kanıtlamıştır."
+  },
+  {
+    "id": "kb_06",
+    "topic": "dinlenme_suresi_2024",
+    "title": "Setler Arası Dinlenme Süresi Bayesyen Meta-Analizi",
+    "source": "Singer et al. (2024) - Frontiers in Sports and Active Living | DOI: 10.3389/fspor.2024.1429789",
+    "content": "60 saniyeden uzun dinlenme aralıkları (<60 sn'ye kıyasla) kas büyümesi için daha avantajlıdır. Hipertrofi için bileşik hareketlerde 90-120 saniye, izole hareketlerde 60-90 saniye dinlenme hacim kaybını önler; 2 dakikanın ötesinde ek hipertrofi faydası sınırlıdır."
+  },
+  {
+    "id": "kb_07",
+    "topic": "kuvvet_doz_tepki",
+    "title": "Kuvvet ve Kondisyon Alanında Doz-Tepki Modellemesi",
+    "source": "Swinton (2024) - Sports Medicine | DOI: 10.1007/s40279-024-02006-3",
+    "content": "Maksimal kuvvet gelişimi yüksek mekanik yüklenme (3-6 tekrar, >%80 1RM) ve çok eklemli bileşik hareketlere öncelik verilmesiyle optimize edilir; setler arası 2-3 dakika tam dinlenme sinir sistemi toparlanmasını destekler."
+  },
+  {
+    "id": "kb_08",
+    "topic": "uzun_kas_boyu_hamstring",
+    "title": "Arka Bacakta Uzun Kas Boyu (Oturarak Leg Curl) Üstünlüğü",
+    "source": "Maeo et al. (2021) - Med. Sci. Sports Exerc. | DOI: 10.1249/MSS.0000000000002523",
+    "content": "Kalçanın bükülü olduğu oturarak leg curl (seated leg curl), hamstring kaslarını daha uzun boyda yüklediği için yüzüstü leg curl'e kıyasla belirgin şekilde daha fazla kas büyümesi (+%14 vs +%9) sağlar."
+  },
+  {
+    "id": "kb_09",
+    "topic": "uzun_kas_boyu_triceps",
+    "title": "Triceps Uzun Başı İçin Baş Üstü Ekstansiyon Üstünlüğü",
+    "source": "Maeo et al. (2023) - European Journal of Sport Science | DOI: 10.1080/17461391.2022.2100279",
+    "content": "Baş üstü triceps ekstansiyonu (overhead extension), kolun gövde yanında kaldığı pushdown hareketine kıyasla triceps uzun başında yaklaşık 1.5 kat daha fazla hipertrofi (+%28.5 vs +%19.6) üretir."
+  },
+  {
+    "id": "kb_10",
+    "topic": "hareket_acikligi_rom",
+    "title": "Tam Hareket Açıklığı ve Gerilmiş Pozisyonda Yükleme",
+    "source": "Wolf et al. (2023) - Int. Journal of Strength and Conditioning | DOI: 10.47206/ijsc.v3i1.182",
+    "content": "Bayesyen meta-analiz sonuçları, tam hareket açıklığı (Full ROM) ve özellikle kasın gerilmiş (uzun) pozisyonunda üretilen mekanik gerilimin hipertrofi için en etkili strateji olduğunu ortaya koymaktadır."
+  },
+  {
+    "id": "kb_11",
+    "topic": "kalca_hip_thrust_squat_2023",
+    "title": "Kalça Hipertrofisinde Hip Thrust vs Back Squat Karşılaştırması",
+    "source": "Plotkin et al. (2023) - Frontiers in Physiology | DOI: 10.3389/fphys.2023.1279170 | PMID: 37873132",
+    "content": "Hip thrust ve back squat gluteus maximus (kalça) kasında benzer hipertrofi üretir; squat ek olarak kuadriseps ve adduktor gelişimini artırırken hip thrust diz dostu mükemmel bir kalça alternatifidir."
+  },
+  {
+    "id": "kb_12",
+    "topic": "gogus_incline_flat_2020",
+    "title": "Üst Göğüs İçin Eğimli (Incline) vs Düz Bench Press",
+    "source": "Chaves et al. (2020) - Int. Journal of Exercise Science | PMID: 32922646 | DOI: 10.70252/FDNB1158",
+    "content": "30-45° eğimli itişler (incline press) üst göğüs (klaviküler) liflerinde bölgesel hipertrofiyi belirgin biçimde artırır; düz ve eğimli itişlerin kombinasyonu tüm göğüs gelişimini optimize eder."
+  },
+  {
+    "id": "kb_13",
+    "topic": "cinsiyet_farklari_2020",
+    "title": "Kadın ve Erkeklerde Direnç Antrenmanı Hipertrofi Yanıtı",
+    "source": "Roberts, Nuckols & Krieger (2020) - J. Strength Cond. Res. | DOI: 10.1519/JSC.0000000000003521 | PMID: 32302814",
+    "content": "Kadın ve erkekler benzer göreceli (%) kas kütlesi artışı elde eder; kadınlar set içi yorgunluğa karşı daha yüksek direnç ve üst vücutta daha hızlı göreceli kuvvet artışı gösterebilir."
+  },
+  {
+    "id": "kb_14",
+    "topic": "es_zamanli_kardiyo_direnc_2022",
+    "title": "Eş Zamanlı Kardiyo ve Direnç Antrenmanı (İnterferans Analizi)",
+    "source": "Schumann et al. (2022) - Sports Medicine | DOI: 10.1007/s40279-021-01587-7 | PMID: 34757594",
+    "content": "Güncel meta-analiz, aerobik kardiyo (özellikle Zone 2 yürüyüş/bisiklet) ile direnç antrenmanını birlikte yapmanın maksimal kuvveti ve kas hipertrofisini bozmadığını ortaya koymuştur."
+  },
+  {
+    "id": "kb_15",
+    "topic": "deload_konsensus_2023",
+    "title": "Kuvvet ve Fizik Sporlarında Deload (Yük Azaltma) Konsensüsü",
+    "source": "Bell et al. (2023) - Sports Medicine - Open | DOI: 10.1186/s40798-023-00633-0 | PMID: 37730925",
+    "content": "Uluslararası Delphi konsensüsü, her 4-6 haftada bir uygulanan ve set hacmini %30-50 azaltırken ağırlıkları koruyan planlı deload haftalarının biriken yorgunluğu giderip uzun vadeli gelişimi koruduğunu belirtir."
+  },
+  {
+    "id": "kb_16",
+    "topic": "uyku_kas_protein_sentezi_2021",
+    "title": "Uyku Yoksunluğunun Kas Protein Sentezine Etkisi",
+    "source": "Lamon et al. (2021) - Physiological Reports | DOI: 10.14814/phy2.14660 | PMID: 33400856",
+    "content": "Tek bir gece yetersiz uyku kas protein sentezini %18 azaltır, kortizolü %21 artırır ve testosteronu %24 düşürür. Optimal hipertrofi ve yağ yakımı için gecelik 7-9 saat kaliteli uyku kritiktir."
+  },
+  {
+    "id": "kb_17",
+    "topic": "uyku_performans_2022",
+    "title": "Akut Uyku Kaybı ve Egzersiz Performansı Meta-Analizi",
+    "source": "Craven et al. (2022) - Sports Medicine | DOI: 10.1007/s40279-022-01706-y | PMID: 35708804",
+    "content": "Sistematik derleme ve meta-analiz, akut uyku kısıtlamasının kuvvet, dayanıklılık ve teknik egzersiz performansını anlamlı düzeyde düşürdüğünü kanıtlamaktadır."
+  },
+  {
+    "id": "kb_18",
+    "topic": "kardiyo_yag_oksidasyonu",
+    "title": "Koşu Bandı Yürüyüşü vs Bisiklette Yağ Oksidasyonu",
+    "source": "Achten et al. (2003) - Metabolism | DOI: 10.1016/S0026-0495(03)00068-4",
+    "content": "Vücut ağırlığını taşıyan koşu bandı yürüyüşü/egzersizi, aynı göreceli nabız bölgesinde (Zone 2 / Fatmax) sabit bisiklete kıyasla daha fazla aktif kas kütlesi kullandığı için daha yüksek mutlak yağ oksidasyonu sağlar."
+  },
+  {
+    "id": "kb_19",
+    "topic": "kardiyo_fatmax_ekipman",
+    "title": "Farklı Kardiyo Ekipmanlarında Maksimal Yağ Oksidasyonu (MFO)",
+    "source": "Gagnon et al. (2021) - Int. Journal of Sports Medicine | DOI: 10.1055/a-1351-4502",
+    "content": "Farklı kardiyo ekipmanları karşılaştırıldığında ağırlık taşıyan yürüyüş/eğimli yürüyüş protokolleri en yüksek Fatmax yağ yakım hızına ulaşırken, bisiklet ve eliptik eklem koruyucu düşük darbeli alternatifler sunar."
+  },
+  {
+    "id": "kb_20",
+    "topic": "egimli_yuruyus_diz_yuku",
+    "title": "Eğimli Yürüyüşün Biyomekaniği ve Diz Eklemi Yükü",
+    "source": "Ehlen, Reiser & Browning (2011) - Med. Sci. Sports Exerc. | DOI: 10.1249/MSS.0b013e3182098a6c",
+    "content": "Eğimli koşu bandı yürüyüşü, düz koşuya kıyasla yer tepki kuvveti darbe piklerini dramatik biçimde azaltırken enerji harcamasını ve kalça/arka bacak aktivasyonunu artırarak eklem dostu yağ yakımı sunar."
+  },
+  {
+    "id": "kb_21",
+    "topic": "tanaka_nabiz_zone2",
+    "title": "Yaşa Bağlı Maksimal Kalp Atım Hızı (Tanaka Formülü)",
+    "source": "Tanaka, Monahan & Seals (2001) - J. Am. Coll. Cardiol. | DOI: 10.1016/S0735-1097(00)01054-8",
+    "content": "Klasik 220-yaş formülünün aksine Tanaka formülü (208 - 0.7 × Yaş) yetişkinlerde maksimal nabzı daha yüksek doğrulukla tahmin eder; Zone 2 aerobik yağ yakımı bu değerin %60-70 aralığındadır."
+  },
+  {
+    "id": "kb_22",
+    "topic": "kalori_fazlasi_hipertrofi",
+    "title": "Kas Kütlesi Artışı İçin Optimal Kalori Fazlası",
+    "source": "Slater et al. (2019) - Frontiers in Nutrition | DOI: 10.3389/fnut.2019.00131",
+    "content": "Hipertrofi döneminde kontrolsüz yüksek kalori fazlası yağlanmayı artırır. Günlük enerji harcamasının %5-15 üzerinde (yaklaşık +200–350 kcal/gün) ölçülü bir kalori fazlası yağsız kas kazanımını optimize eder."
+  },
+  {
+    "id": "kb_23",
+    "topic": "kalori_acigi_kas_koruma",
+    "title": "Kalori Açığında Kas Kütlesini Koruma Eşiği",
+    "source": "Murphy & Koehler (2022) - Scand. J. Med. Sci. Sports | DOI: 10.1111/sms.14075",
+    "content": "Meta-regresyon analizi, günlük ~500 kcal'i aşan agresif enerji açıklarının direnç antrenmanına rağmen yağsız kas kütlesi kazanımını ve korunmasını belirgin biçimde bozduğunu göstermektedir."
+  },
+  {
+    "id": "kb_24",
+    "topic": "vucut_rekompozisyonu",
+    "title": "Aynı Anda Yağ Yakımı ve Kas Kazanımı (Rekompozisyon)",
+    "source": "Barakat et al. (2020) - Strength and Conditioning Journal | DOI: 10.1519/SSC.0000000000000584",
+    "content": "Yüksek protein alımı, kademeli direnç antrenmanı ve hafif enerji dengesi/açığı ile yalnızca yeni başlayanlarda değil, deneyimli bireylerde de eş zamanlı yağ kaybı ve kas kazanımı (rekompozisyon) mümkündür."
+  },
+  {
+    "id": "kb_25",
+    "topic": "protein_issn",
+    "title": "Sporcularda Günlük Protein İhtiyacı (ISSN Konum Bildirisi)",
+    "source": "Jäger et al. (2017) - J. Int. Soc. Sports Nutr. | DOI: 10.1186/s12970-017-0177-8",
+    "content": "Direnç antrenmanı yapan bireylerde kas protein sentezini ve toparlanmayı desteklemek için günlük 1.4–2.0 g/kg protein önerilir; kalori açığı dönemlerinde kas kaybını önlemek için 2.0–2.4 g/kg aralığına çıkılabilir."
+  },
+  {
+    "id": "kb_26",
+    "topic": "protein_meta_analiz",
+    "title": "Protein Alımının Kas Kütlesi ve Kuvvet Üzerindeki Eşiği",
+    "source": "Morton et al. (2018) - British Journal of Sports Medicine | DOI: 10.1136/bjsports-2017-097608",
+    "content": "49 randomize kontrollü çalışmanın meta-analizi, direnç antrenmanıyla birlikte yaklaşık 1.6 g/kg/gün protein alımının yağsız kütle kazanımında temel optimizasyon eşiği olduğunu göstermektedir."
+  },
+  {
+    "id": "kb_27",
+    "topic": "dusuk_yuksek_agirlik_2017",
+    "title": "Düşük vs Yüksek Ağırlıkla Kas ve Kuvvet Kazanımı",
+    "source": "Schoenfeld et al. (2017) - J. Strength Cond. Res. | DOI: 10.1519/JSC.0000000000002200",
+    "content": "Tükenişe yakın çalışıldığında %30 ile %85 1RM arasındaki farklı yükler benzer hipertrofi üretirken, maksimal kuvvet (1RM) artışı için ağır yüklerle (>%80 1RM) çalışmak belirgin şekilde üstündür."
+  },
+  {
+    "id": "kb_28",
+    "topic": "bel_kısıtı",
+    "title": "Bel Hassasiyeti ve Nötr Omurga Stabilizasyonu",
+    "source": "McGill (2015) - Low Back Disorders (Human Kinetics)",
+    "content": "Bel hassasiyetinde omurgaya yüksek kesme yükü bindiren barbell row ve back squat yerine göğüs destekli çekişler (chest-supported row), dead bug, bird-dog, pallof press ve suitcase carry gibi nötr omurga hareketleri seçilmelidir."
+  },
+  {
+    "id": "kb_29",
+    "topic": "omuz_kısıtı",
+    "title": "Omuz Sıkışması ve Rotator Manşet Dengesi",
+    "source": "Journal of Orthopaedic & Sports Physical Therapy (JOSPT)",
+    "content": "Omuz hassasiyetinde baş üstü ağır presler yerine yüz çekişi (face pull), kürek çekişleri ve kablo/bant ile kontrollü yan açış hareketleri omuz eklem sağlığını ve itiş/çekiş dengesini korur."
+  },
+  {
+    "id": "kb_30",
+    "topic": "bilek_kısıtı",
+    "title": "Bilek Hassasiyeti İçin Nötr Tutuş ve Ekipman Modifikasyonu",
+    "source": "NSCA Essentials of Strength Training & Clinical Modifications",
+    "content": "Bilek ağrısı durumunda yere tam ekstansiyonla basılan şınav veya düz bar tutuşları yerine nötr tutuşlu hammer curl, makine/kablo tutuşları ve direnç bandı alternatifleri eklem stresini azaltır."
+  }
+]

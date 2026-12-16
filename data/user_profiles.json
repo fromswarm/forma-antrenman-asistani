@@ -1,0 +1,55 @@
+{
+  "active_profile_name": "mevcut program",
+  "last_profile": {
+    "goal": "hipertrofi",
+    "level": "ileri",
+    "days": 4,
+    "minutes": 90,
+    "equipment": [
+      "makine_kablo",
+      "kardiyo_ekipmani",
+      "vucut_agirligi",
+      "dambil",
+      "halter",
+      "direnc_bandi"
+    ],
+    "injuries": [],
+    "gender": "erkek",
+    "age": 23,
+    "height": 183.0,
+    "weight": 81.0,
+    "know_bf": false,
+    "bf": 18.0,
+    "use_target_bf": true,
+    "target_bf": 12.0,
+    "activity": "orta"
+  },
+  "last_swaps": {},
+  "saved_profiles": {
+    "mevcut program": {
+      "goal": "hipertrofi",
+      "level": "ileri",
+      "days": 4,
+      "minutes": 90,
+      "equipment": [
+        "makine_kablo",
+        "kardiyo_ekipmani",
+        "vucut_agirligi",
+        "dambil",
+        "halter",
+        "direnc_bandi"
+      ],
+      "injuries": [],
+      "gender": "erkek",
+      "age": 23,
+      "height": 183.0,
+      "weight": 81.0,
+      "know_bf": false,
+      "bf": 18.0,
+      "use_target_bf": true,
+      "target_bf": 12.0,
+      "activity": "orta",
+      "_swaps": {}
+    }
+  }
+}

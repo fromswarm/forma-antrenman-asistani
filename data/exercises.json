@@ -1,0 +1,1155 @@
+[
+  {
+    "id": "ex_001",
+    "name": "Şınav (Push-Up)",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 6,
+      "fat_loss": 8,
+      "endurance": 9,
+      "joint_stress": 3
+    },
+    "cues": "Gövdeyi düz tutun, dirsekleri 45° açıyla indirip göğüste tam gerilim hissederek itin.",
+    "sub_muscle": "orta_gogus"
+  },
+  {
+    "id": "ex_002",
+    "name": "Dumbbell Bench Press",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 7,
+      "joint_stress": 4
+    },
+    "cues": "Kürek kemiklerini sabitleyin, alt noktada göğüs liflerini tam uzatarak kontrollü itin.",
+    "sub_muscle": "orta_gogus"
+  },
+  {
+    "id": "ex_003",
+    "name": "Barbell Bench Press",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "halter",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz",
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 10,
+      "fat_loss": 6,
+      "endurance": 6,
+      "joint_stress": 6
+    },
+    "cues": "Ayakları yere sağlam basın, barı alt göğüs çizgisine kontrollü indirip patlayıcı itin.",
+    "sub_muscle": "orta_gogus"
+  },
+  {
+    "id": "ex_004",
+    "name": "Incline Dumbbell Press (30°)",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "dambil",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 7,
+      "joint_stress": 4
+    },
+    "cues": "30° eğimli sehpada üst göğüs (klaviküler) liflerini derin esnemeyle hedefleyin.",
+    "sub_muscle": "ust_gogus"
+  },
+  {
+    "id": "ex_005",
+    "name": "Cable Chest Fly",
+    "muscle_group": "gogus",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 4,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Dirseklerde hafif kırıklık koruyarak tüm hareket açıklığında sabit gerilim sağlayın.",
+    "sub_muscle": "ic_izole_gogus"
+  },
+  {
+    "id": "ex_006",
+    "name": "Direnç Bandı Göğüs İtiş (Band Chest Press)",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 6,
+      "strength": 5,
+      "fat_loss": 7,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Bandı sabit bir noktadan geçirip omuzları geride tutarak öne itin.",
+    "sub_muscle": "orta_gogus"
+  },
+  {
+    "id": "ex_007",
+    "name": "Machine Chest Press (Oturarak Göğüs Pres)",
+    "muscle_group": "gogus",
+    "secondary_muscles": [
+      "omuz",
+      "kol"
+    ],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Yüksek stabilite sayesinde güvenli biçimde kas tükenişine yakın (RIR 1-2) çalışın.",
+    "sub_muscle": "orta_gogus"
+  },
+  {
+    "id": "ex_008",
+    "name": "Ters Şınav / Masa Çekişi (Inverted Row)",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 6,
+      "fat_loss": 7,
+      "endurance": 9,
+      "joint_stress": 2
+    },
+    "cues": "Kürek kemiklerini birbirine yaklaştırarak göğsü bara doğru çekin.",
+    "sub_muscle": "orta_sirt_yatay"
+  },
+  {
+    "id": "ex_009",
+    "name": "Chest-Supported Dumbbell Row (Sehpa Destekli Çekiş)",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol",
+      "omuz"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Göğsü eğimli sehpaya yaslayarak bel yükünü sıfırlayın; orta sırtı tam gerilimle çekin.",
+    "sub_muscle": "orta_sirt_yatay"
+  },
+  {
+    "id": "ex_010",
+    "name": "One-Arm Dumbbell Row",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 7,
+      "joint_stress": 3
+    },
+    "cues": "Bir elinizle sehpaya destek alın, omurgayı nötr tutarak dambılı kalça hizasına çekin.",
+    "sub_muscle": "lat_yatay"
+  },
+  {
+    "id": "ex_011",
+    "name": "Barbell Bent-Over Row",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol",
+      "karin"
+    ],
+    "equipment": "halter",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 9,
+      "fat_loss": 7,
+      "endurance": 6,
+      "joint_stress": 6
+    },
+    "cues": "Kalçadan menteşe yapın, beli düz tutarak barı karın bölgesine doğru çekin.",
+    "sub_muscle": "lat_yatay"
+  },
+  {
+    "id": "ex_012",
+    "name": "Lat Pulldown (Geniş/Nötr Tutuş)",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Üst noktada lat kaslarını tam uzatın, dirsekleri kalçaya doğru çekin.",
+    "sub_muscle": "lat_dikey"
+  },
+  {
+    "id": "ex_013",
+    "name": "Seated Cable Row",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Dik oturun, kürek kemiklerini öne serbest bırakıp ardından geriye sıkıştırın.",
+    "sub_muscle": "orta_sirt_yatay"
+  },
+  {
+    "id": "ex_014",
+    "name": "Direnç Bandı Sırt Çekiş (Band Row)",
+    "muscle_group": "sirt",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 6,
+      "strength": 5,
+      "fat_loss": 7,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Bandı sabit bir noktaya bağlayıp dirsekleri gövde yanında geriye çekin.",
+    "sub_muscle": "orta_sirt_yatay"
+  },
+  {
+    "id": "ex_015",
+    "name": "Pike Push-Up",
+    "muscle_group": "omuz",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz",
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 7,
+      "fat_loss": 7,
+      "endurance": 8,
+      "joint_stress": 4
+    },
+    "cues": "Ters V pozisyonunda başınızı ellerin önüne kontrollü indirip itin.",
+    "sub_muscle": "on_omuz"
+  },
+  {
+    "id": "ex_016",
+    "name": "Dumbbell Shoulder Press",
+    "muscle_group": "omuz",
+    "secondary_muscles": [
+      "kol"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 8,
+      "fat_loss": 6,
+      "endurance": 7,
+      "joint_stress": 4
+    },
+    "cues": "Dirsekleri hafif öne (skapular düzlemde ~30°) açarak baş üstüne itin.",
+    "sub_muscle": "on_omuz"
+  },
+  {
+    "id": "ex_017",
+    "name": "Cable Lateral Raise (Kabloda Yana Açış)",
+    "muscle_group": "omuz",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 4,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 1
+    },
+    "cues": "Kabloyu bilek/kalça hizasından çekerek yan omuzda alt noktada bile yüksek gerilim yakalayın.",
+    "sub_muscle": "yan_omuz"
+  },
+  {
+    "id": "ex_018",
+    "name": "Dumbbell Lateral Raise",
+    "muscle_group": "omuz",
+    "secondary_muscles": [],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 4,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Hafif ağırlıkla dirsekleri omuz hizasına kadar savurmadan kontrollü açın.",
+    "sub_muscle": "yan_omuz"
+  },
+  {
+    "id": "ex_019",
+    "name": "Barbell Overhead Press",
+    "muscle_group": "omuz",
+    "secondary_muscles": [
+      "kol",
+      "karin"
+    ],
+    "equipment": "halter",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "omuz",
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 8,
+      "strength": 10,
+      "fat_loss": 7,
+      "endurance": 6,
+      "joint_stress": 6
+    },
+    "cues": "Kalça ve karın kaslarını kilitleyerek barı dikey hatta baş üstüne itin.",
+    "sub_muscle": "on_omuz"
+  },
+  {
+    "id": "ex_020",
+    "name": "Cable Face Pull",
+    "muscle_group": "omuz",
+    "secondary_muscles": [
+      "sirt"
+    ],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 8,
+      "strength": 5,
+      "fat_loss": 5,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Halatı alın hizasına çekip dış rotasyon yapın; rotator manşet ve arka omuz dostudur.",
+    "sub_muscle": "arka_omuz"
+  },
+  {
+    "id": "ex_021",
+    "name": "Direnç Bandı Yana Açış (Band Lateral Raise)",
+    "muscle_group": "omuz",
+    "secondary_muscles": [],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 4,
+      "fat_loss": 6,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Bandın üzerine basın ve kolları omuz hizasına kadar kontrollü kaldırın.",
+    "sub_muscle": "yan_omuz"
+  },
+  {
+    "id": "ex_022",
+    "name": "Bodyweight Squat",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "diz"
+    ],
+    "scores": {
+      "hypertrophy": 6,
+      "strength": 5,
+      "fat_loss": 9,
+      "endurance": 9,
+      "joint_stress": 3
+    },
+    "cues": "Dizleri ayak parmak yönünde tutun, kalçayı geriye ve aşağı indirin.",
+    "sub_muscle": "kuadriseps"
+  },
+  {
+    "id": "ex_023",
+    "name": "Glute Bridge (Kalça Köprüsü)",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 6,
+      "fat_loss": 7,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Topuklardan güç alarak kalçayı yukarı kaldırın; diz ve bel dostu temel kalça hareketidir.",
+    "sub_muscle": "kalca"
+  },
+  {
+    "id": "ex_024",
+    "name": "Barbell / Dumbbell Hip Thrust",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 9,
+      "fat_loss": 7,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Kürek kemiklerini sehpaya dayayın, üst noktada kalçayı 1 saniye tam sıkıştırın.",
+    "sub_muscle": "kalca"
+  },
+  {
+    "id": "ex_025",
+    "name": "Bulgarian Split Squat",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "dambil",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "diz"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 8,
+      "fat_loss": 9,
+      "endurance": 8,
+      "joint_stress": 4
+    },
+    "cues": "Tek bacak dengesiyle derin kalça ve kuadriseps esnemesi sağlayarak dik yükselin.",
+    "sub_muscle": "kuadriseps"
+  },
+  {
+    "id": "ex_026",
+    "name": "Goblet Squat",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "diz"
+    ],
+    "scores": {
+      "hypertrophy": 8,
+      "strength": 7,
+      "fat_loss": 8,
+      "endurance": 8,
+      "joint_stress": 4
+    },
+    "cues": "Dambılı göğüs önünde dik tutun, gövdeyi dik koruyarak çömelin.",
+    "sub_muscle": "kuadriseps"
+  },
+  {
+    "id": "ex_027",
+    "name": "Dumbbell Romanian Deadlift (RDL)",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "sirt"
+    ],
+    "equipment": "dambil",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 9,
+      "fat_loss": 7,
+      "endurance": 7,
+      "joint_stress": 4
+    },
+    "cues": "Dizleri hafif kırık tutup kalçayı geriye itin; arka bacak uzun kas boyunda gerilsin.",
+    "sub_muscle": "hamstring"
+  },
+  {
+    "id": "ex_028",
+    "name": "Barbell Back Squat",
+    "muscle_group": "bacak",
+    "secondary_muscles": [
+      "karin",
+      "sirt"
+    ],
+    "equipment": "halter",
+    "difficulty": 3,
+    "mechanic": "compound",
+    "contraindications": [
+      "diz",
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 10,
+      "fat_loss": 8,
+      "endurance": 6,
+      "joint_stress": 7
+    },
+    "cues": "Karın içi basıncı kurun, paralel derinliğe inip topuklardan yukarı itin.",
+    "sub_muscle": "kuadriseps"
+  },
+  {
+    "id": "ex_029",
+    "name": "Seated Leg Curl (Oturarak Arka Bacak)",
+    "muscle_group": "bacak",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 6,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 1
+    },
+    "cues": "Kalça bükülü pozisyonda hamstring daha uzun boyda çalışır (Maeo et al., 2021); kontrollü bükün.",
+    "sub_muscle": "hamstring"
+  },
+  {
+    "id": "ex_030",
+    "name": "Leg Press",
+    "muscle_group": "bacak",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [
+      "diz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 9,
+      "fat_loss": 7,
+      "endurance": 7,
+      "joint_stress": 4
+    },
+    "cues": "Belinizi pedden ayırmadan platformu derin ama kontrollü indirip dizleri kilitlemeden itin.",
+    "sub_muscle": "kuadriseps"
+  },
+  {
+    "id": "ex_031",
+    "name": "Direnç Bandı Kalça Köprüsü (Band Glute Bridge)",
+    "muscle_group": "bacak",
+    "secondary_muscles": [],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 6,
+      "fat_loss": 7,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Bandı diz üstüne yerleştirip dizleri hafif dışa iterek kalçayı kaldırın.",
+    "sub_muscle": "kalca"
+  },
+  {
+    "id": "ex_032",
+    "name": "Incline Dumbbell Bicep Curl (Eğimli Sehpada Curl)",
+    "muscle_group": "kol",
+    "secondary_muscles": [],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 5,
+      "fat_loss": 4,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "45° sehpada kollar gövdenin gerisinde kalarak biceps uzun başını tam esnemede çalıştırır.",
+    "sub_muscle": "biceps_uzun"
+  },
+  {
+    "id": "ex_033",
+    "name": "Hammer Curl",
+    "muscle_group": "kol",
+    "secondary_muscles": [],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 6,
+      "fat_loss": 4,
+      "endurance": 8,
+      "joint_stress": 1
+    },
+    "cues": "Nötr tutuşla kaldırın; brakialis ve ön kolu hedefleyen bilek dostu seçenektir.",
+    "sub_muscle": "biceps_brakialis"
+  },
+  {
+    "id": "ex_034",
+    "name": "Overhead Cable Triceps Extension (Baş Üstü Triceps)",
+    "muscle_group": "kol",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 6,
+      "fat_loss": 4,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Kollar baş üstündeyken triceps uzun başı maksimum gerilir (Maeo et al., 2023).",
+    "sub_muscle": "triceps_uzun"
+  },
+  {
+    "id": "ex_035",
+    "name": "Cable Triceps Pushdown",
+    "muscle_group": "kol",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 6,
+      "fat_loss": 4,
+      "endurance": 8,
+      "joint_stress": 1
+    },
+    "cues": "Üst kolları sabit tutarak halatı aşağı doğru kontrollü açın.",
+    "sub_muscle": "triceps_lateral"
+  },
+  {
+    "id": "ex_036",
+    "name": "Close-Grip Push-Up (Dar Şınav)",
+    "muscle_group": "kol",
+    "secondary_muscles": [
+      "gogus"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 2,
+    "mechanic": "compound",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 6,
+      "fat_loss": 7,
+      "endurance": 8,
+      "joint_stress": 3
+    },
+    "cues": "Elleri omuz genişliğinden dar tutarak arka kol odaklı şınav çekin.",
+    "sub_muscle": "triceps_lateral"
+  },
+  {
+    "id": "ex_037",
+    "name": "Direnç Bandı Biceps Curl",
+    "muscle_group": "kol",
+    "secondary_muscles": [],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 4,
+      "fat_loss": 5,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Bandın üzerine basıp dirsekleri oynatmadan yukarı çekin.",
+    "sub_muscle": "biceps_uzun"
+  },
+  {
+    "id": "ex_038",
+    "name": "Plank",
+    "muscle_group": "karin",
+    "secondary_muscles": [
+      "omuz"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 6,
+      "strength": 6,
+      "fat_loss": 7,
+      "endurance": 10,
+      "joint_stress": 2
+    },
+    "cues": "Ön kollar üzerinde belinizi çukurlaştırmadan 30-60 saniye nötr omurga koruyun.",
+    "sub_muscle": "rectus_abdominis"
+  },
+  {
+    "id": "ex_039",
+    "name": "Dead Bug",
+    "muscle_group": "karin",
+    "secondary_muscles": [],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 6,
+      "strength": 6,
+      "fat_loss": 6,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Bel boşluğunu yere bastırarak çapraz kol ve bacağı uzatın; McGill bel dostu stabilizasyon.",
+    "sub_muscle": "derin_merkez"
+  },
+  {
+    "id": "ex_040",
+    "name": "Cable Crunch",
+    "muscle_group": "karin",
+    "secondary_muscles": [],
+    "equipment": "makine_kablo",
+    "difficulty": 2,
+    "mechanic": "isolation",
+    "contraindications": [
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 7,
+      "fat_loss": 5,
+      "endurance": 7,
+      "joint_stress": 3
+    },
+    "cues": "Kalçayı sabit tutup göğüs kafesini pelvise doğru bükerek rectus abdominis'i sıkın.",
+    "sub_muscle": "rectus_abdominis"
+  },
+  {
+    "id": "ex_041",
+    "name": "Bird-Dog",
+    "muscle_group": "karin",
+    "secondary_muscles": [
+      "sirt"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 5,
+      "strength": 5,
+      "fat_loss": 6,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Dört ayak pozisyonunda dengeyi bozmadan çapraz kol ve bacağı uzatın.",
+    "sub_muscle": "derin_merkez"
+  },
+  {
+    "id": "ex_042",
+    "name": "Direnç Bandı Pallof Press",
+    "muscle_group": "karin",
+    "secondary_muscles": [],
+    "equipment": "direnc_bandi",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 7,
+      "fat_loss": 6,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Yandan gelen bandı gövdeyi döndürmeden ileri itin (anti-rotasyon merkez güçlendirme).",
+    "sub_muscle": "oblik_anti_rotasyon"
+  },
+  {
+    "id": "ex_050",
+    "name": "Dumbbell Suitcase Carry (Tek El Yük Taşıma)",
+    "muscle_group": "karin",
+    "secondary_muscles": [
+      "omuz"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "compound",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 7,
+      "strength": 8,
+      "fat_loss": 7,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Tek elinizde dambıl ile gövdeyi yana eğmeden dik yürüyün; McGill bel dostu oblik stabilizasyonu.",
+    "sub_muscle": "oblik_anti_rotasyon"
+  },
+  {
+    "id": "ex_043",
+    "name": "Eğimli Koşu Bandı Yürüyüşü (Incline Walk — Zone 2)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "bacak"
+    ],
+    "equipment": "kardiyo_ekipmani",
+    "difficulty": 1,
+    "mechanic": "cardio",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 3,
+      "strength": 3,
+      "fat_loss": 10,
+      "endurance": 10,
+      "joint_stress": 2
+    },
+    "cues": "%8-12 eğim, 4.5-5.5 km/s hızda (Zone 2, Maks. Nabzın %60-70'i) tutunmadan yürüyün; koşuya göre eklem darbesi düşüktür.",
+    "sub_muscle": "zone2_yuruyus"
+  },
+  {
+    "id": "ex_044",
+    "name": "Sabit Bisiklet (Zone 2 Aerobik Sürüş)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "bacak"
+    ],
+    "equipment": "kardiyo_ekipmani",
+    "difficulty": 1,
+    "mechanic": "cardio",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 3,
+      "strength": 3,
+      "fat_loss": 9,
+      "endurance": 10,
+      "joint_stress": 1
+    },
+    "cues": "Sele yüksekliğini diz hafif kırık olacak şekilde ayarlayın; sıfır darbeli, diz dostu aerobik kondisyon.",
+    "sub_muscle": "zone2_bisiklet"
+  },
+  {
+    "id": "ex_045",
+    "name": "Kürek Ergometresi (Rowing Ergometer — Zone 2/3)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "sirt",
+      "bacak",
+      "kol"
+    ],
+    "equipment": "kardiyo_ekipmani",
+    "difficulty": 2,
+    "mechanic": "cardio",
+    "contraindications": [
+      "bel"
+    ],
+    "scores": {
+      "hypertrophy": 5,
+      "strength": 5,
+      "fat_loss": 10,
+      "endurance": 10,
+      "joint_stress": 2
+    },
+    "cues": "Önce bacak itişi, sonra gövde ve kol çekişi sırasıyla tüm vücut yüksek kalori harcaması.",
+    "sub_muscle": "tum_vucut_kardiyo"
+  },
+  {
+    "id": "ex_046",
+    "name": "Eliptik Bisiklet (Elliptical Trainer)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "bacak",
+      "omuz"
+    ],
+    "equipment": "kardiyo_ekipmani",
+    "difficulty": 1,
+    "mechanic": "cardio",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 3,
+      "strength": 2,
+      "fat_loss": 9,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Darbesiz kapalı zincir hareketle kalp atım hızını Zone 2 aralığında koruyun.",
+    "sub_muscle": "zone2_bisiklet"
+  },
+  {
+    "id": "ex_047",
+    "name": "Tempolu Yürüyüş (Brisk Walk — Zone 2)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "bacak"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "cardio",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 2,
+      "strength": 2,
+      "fat_loss": 9,
+      "endurance": 9,
+      "joint_stress": 1
+    },
+    "cues": "Ekipmansız en sürdürülebilir yağ oksidasyonu (Fatmax) kardiyosu; konuşabilecek ama şarkı söyleyemeyecek tempoda.",
+    "sub_muscle": "zone2_yuruyus"
+  },
+  {
+    "id": "ex_048",
+    "name": "Düşük Etkili İnterval (Low-Impact Shadow Boxing / Step-Jack)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "omuz",
+      "karin"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 1,
+    "mechanic": "cardio",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 3,
+      "strength": 2,
+      "fat_loss": 9,
+      "endurance": 9,
+      "joint_stress": 2
+    },
+    "cues": "Sıçramadan 40 sn tempolu / 20 sn aktif dinlenme aralıklarıyla metabolik harcamayı artırın.",
+    "sub_muscle": "tum_vucut_kardiyo"
+  },
+  {
+    "id": "ex_049",
+    "name": "İp Atlama (Jump Rope — HIIT/Kondisyon)",
+    "muscle_group": "kardiyo",
+    "secondary_muscles": [
+      "bacak",
+      "omuz"
+    ],
+    "equipment": "vucut_agirligi",
+    "difficulty": 2,
+    "mechanic": "cardio",
+    "contraindications": [
+      "diz",
+      "bilek"
+    ],
+    "scores": {
+      "hypertrophy": 3,
+      "strength": 3,
+      "fat_loss": 10,
+      "endurance": 10,
+      "joint_stress": 5
+    },
+    "cues": "Ayak uçlarında kısa sıçramalarla 45 sn çalışma / 30 sn dinlenme döngüsü uygulayın.",
+    "sub_muscle": "tum_vucut_kardiyo"
+  },
+  {
+    "id": "ex_051",
+    "name": "High-to-Low Cable Chest Fly (Alt Göğüs Kablo)",
+    "muscle_group": "gogus",
+    "sub_muscle": "alt_gogus",
+    "secondary_muscles": [
+      "omuz"
+    ],
+    "equipment": "makine_kablo",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 5,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Üst makaradan kalça hizasına doğru çekerek alt göğüs liflerini tam kasılmaya ulaştırın."
+  },
+  {
+    "id": "ex_052",
+    "name": "Dumbbell Overhead Triceps Extension",
+    "muscle_group": "kol",
+    "sub_muscle": "triceps_uzun",
+    "secondary_muscles": [],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [
+      "omuz"
+    ],
+    "scores": {
+      "hypertrophy": 10,
+      "strength": 6,
+      "fat_loss": 4,
+      "endurance": 8,
+      "joint_stress": 2
+    },
+    "cues": "Dirsekleri baş yanında sabit tutarak dambılı baş arkasından yukarı itin (triceps uzun baş odaklı)."
+  },
+  {
+    "id": "ex_053",
+    "name": "Chest-Supported Rear Delt Dumbbell Fly",
+    "muscle_group": "omuz",
+    "sub_muscle": "arka_omuz",
+    "secondary_muscles": [
+      "sirt"
+    ],
+    "equipment": "dambil",
+    "difficulty": 1,
+    "mechanic": "isolation",
+    "contraindications": [],
+    "scores": {
+      "hypertrophy": 9,
+      "strength": 4,
+      "fat_loss": 5,
+      "endurance": 8,
+      "joint_stress": 1
+    },
+    "cues": "Eğimli sehpaya göğsünüzü yaslayıp kolları 45° açıyla yana açın; bel ve omuz dostudur."
+  }
+]
